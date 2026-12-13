@@ -58,6 +58,11 @@ mlruns/
 .gstack/
 .lesson-screen/
 
+# ignore those patterns
+*.pt
+*.pth
+*.safetensors
+
 .link-cache.json
 .claude/
 
